@@ -1,7 +1,5 @@
 # NetcodeKit
 
-![NetcodeKit Showcase](assets/preview.png)
-
 > **Made by Rishon.** Anyone can use, modify, and ship this in indie or AAA multiplayer games — just please give credit.
 
 [![Follow on Instagram](https://img.shields.io/badge/Instagram-abricus__games-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/abricus_games/)
